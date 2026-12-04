@@ -4,7 +4,6 @@
 .DS_Store
 .glm-ocr-cache/
 TODO*
-Gemfile.lock
 _site
 relaton/
 test.*
