@@ -32,7 +32,7 @@ jobs:
           bundle update mn2pdf
 
       - name: Setup Metanorma with oiml flavor
-        uses: actions-mn/setup@v3
+        uses: actions-mn/setup@v1
         with:
           installation-method: gem
           # extra-flavors: oiml
@@ -49,7 +49,7 @@ jobs:
           bundle exec fontist install "Futura PT Light"
 
       - name: Metanorma generate site
-        uses: actions-mn/build-and-publish@v2
+        uses: actions-mn/build-and-publish@v1
         with:
           agree-to-terms: true
           destination: artifact
