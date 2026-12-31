@@ -14,11 +14,19 @@
 :local-cache-only:
 
 include::sections/00-foreword.adoc[]
+
 include::sections/01-introduction.adoc[]
+
 include::sections/02-scope.adoc[]
+
 include::sections/03-terminology.adoc[]
+
 include::sections/04-status-acceptance.adoc[]
+
 include::sections/05-scheme-b.adoc[]
+
 include::sections/06-scheme-a.adoc[]
+
 include::sections/07-transition-b-to-a.adoc[]
+
 include::sections/08-references.adoc[]

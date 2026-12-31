@@ -14,13 +14,23 @@
 :local-cache-only:
 
 include::sections/00-foreword.adoc[]
+
 include::sections/01-introduction.adoc[]
+
 include::sections/02-scope.adoc[]
+
 include::sections/03-terminology.adoc[]
+
 include::sections/04-general.adoc[]
+
 include::sections/05-scheme-a.adoc[]
+
 include::sections/06-scheme-b.adoc[]
+
 include::sections/07-manufacturer-tl.adoc[]
+
 include::sections/08-extension-reduction.adoc[]
+
 include::sections/09-withdrawal.adoc[]
+
 include::sections/10-references.adoc[]

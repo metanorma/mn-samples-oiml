@@ -14,12 +14,21 @@
 :local-cache-only:
 
 include::sections/00-foreword.adoc[]
+
 include::sections/01-introduction.adoc[]
+
 include::sections/02-scope.adoc[]
+
 include::sections/03-terminology.adoc[]
+
 include::sections/04-admission-utilizer.adoc[]
+
 include::sections/05-admission-associate.adoc[]
+
 include::sections/06-amendment.adoc[]
+
 include::sections/07-withdrawal.adoc[]
+
 include::sections/08-notification.adoc[]
+
 include::sections/09-references.adoc[]
