@@ -36,7 +36,7 @@ A template for the annual report is provided on the OIML-CS pages of the OIML we
 
 The annual report will contain proposals and recommendations of the Management Committee that require approval by the CIML regarding
 
-[[8-3a]] . changes to OIML B 18 <<OIML_B_18>>,
+. [[ciml-change]] changes to OIML B 18 <<OIML_B_18>>,
 
 . appointment of the Management Committee Chairperson and Deputy Chairperson, as appropriate,
 
